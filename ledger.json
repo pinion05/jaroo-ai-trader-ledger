@@ -156,7 +156,8 @@
       "orderId": null,
       "orderStatus": "skipped",
       "errorMessage": null,
-      "createdAt": "2026-11-30T22:35:20.190+09:00"
+      "createdAt": "2026-11-30T22:35:20.190+09:00",
+      "symbolName": "리튬포어스"
      },
      {
       "logId": "jdg_143f6a0230f9",
@@ -194,7 +195,8 @@
       "orderId": null,
       "orderStatus": "skipped",
       "errorMessage": null,
-      "createdAt": "2026-11-30T22:35:20.188+09:00"
+      "createdAt": "2026-11-30T22:35:20.188+09:00",
+      "symbolName": "큐라티스"
      },
      {
       "logId": "jdg_951347a14fdb",
@@ -232,7 +234,8 @@
       "orderId": null,
       "orderStatus": "skipped",
       "errorMessage": null,
-      "createdAt": "2026-11-30T22:35:20.186+09:00"
+      "createdAt": "2026-11-30T22:35:20.186+09:00",
+      "symbolName": "M83"
      },
      {
       "logId": "jdg_07df650ebd8a",
@@ -270,7 +273,8 @@
       "orderId": null,
       "orderStatus": "skipped",
       "errorMessage": null,
-      "createdAt": "2026-11-30T22:35:20.184+09:00"
+      "createdAt": "2026-11-30T22:35:20.184+09:00",
+      "symbolName": "한국정보인증"
      },
      {
       "logId": "jdg_69f93e70d2cf",
@@ -308,7 +312,8 @@
       "orderId": "od_1dd6432ee092",
       "orderStatus": "filled",
       "errorMessage": null,
-      "createdAt": "2026-11-30T22:35:20.182+09:00"
+      "createdAt": "2026-11-30T22:35:20.182+09:00",
+      "symbolName": "포메탈"
      },
      {
       "logId": "jdg_726205174b1d",
@@ -346,7 +351,8 @@
       "orderId": "od_920c48464468",
       "orderStatus": "filled",
       "errorMessage": null,
-      "createdAt": "2026-11-30T22:35:20.178+09:00"
+      "createdAt": "2026-11-30T22:35:20.178+09:00",
+      "symbolName": "가비아"
      },
      {
       "logId": "jdg_d96d1f6f3996",
@@ -384,7 +390,8 @@
       "orderId": "od_5eafeee6f0e2",
       "orderStatus": "filled",
       "errorMessage": null,
-      "createdAt": "2026-11-30T22:35:20.174+09:00"
+      "createdAt": "2026-11-30T22:35:20.174+09:00",
+      "symbolName": "디씨엠"
      },
      {
       "logId": "jdg_0490843b8f52",
@@ -422,7 +429,8 @@
       "orderId": "od_b37648de94b6",
       "orderStatus": "filled",
       "errorMessage": null,
-      "createdAt": "2026-11-30T22:35:20.169+09:00"
+      "createdAt": "2026-11-30T22:35:20.169+09:00",
+      "symbolName": "계룡건설"
      },
      {
       "logId": "jdg_636fadc40370",
@@ -460,7 +468,8 @@
       "orderId": "od_fe15739a0913",
       "orderStatus": "filled",
       "errorMessage": null,
-      "createdAt": "2026-11-30T22:35:20.160+09:00"
+      "createdAt": "2026-11-30T22:35:20.160+09:00",
+      "symbolName": "진양산업"
      },
      {
       "logId": "jdg_7b9b40420f52",
@@ -500,7 +509,8 @@
       "orderId": null,
       "orderStatus": "skipped",
       "errorMessage": null,
-      "createdAt": "2026-11-30T16:46:22.593+09:00"
+      "createdAt": "2026-11-30T16:46:22.593+09:00",
+      "symbolName": "카카오뱅크"
      },
      {
       "logId": "jdg_f51643a721e3",
@@ -540,7 +550,8 @@
       "orderId": null,
       "orderStatus": "skipped",
       "errorMessage": null,
-      "createdAt": "2026-11-30T16:46:22.592+09:00"
+      "createdAt": "2026-11-30T16:46:22.592+09:00",
+      "symbolName": "대한과학"
      },
      {
       "logId": "jdg_5629d4679bc7",
@@ -580,7 +591,8 @@
       "orderId": null,
       "orderStatus": "skipped",
       "errorMessage": null,
-      "createdAt": "2026-11-30T16:46:22.591+09:00"
+      "createdAt": "2026-11-30T16:46:22.591+09:00",
+      "symbolName": "롯데손해보험"
      },
      {
       "logId": "jdg_a0859d0c9985",
@@ -620,7 +632,8 @@
       "orderId": null,
       "orderStatus": "skipped",
       "errorMessage": null,
-      "createdAt": "2026-11-30T16:46:22.590+09:00"
+      "createdAt": "2026-11-30T16:46:22.590+09:00",
+      "symbolName": "시지메드텍"
      },
      {
       "logId": "jdg_37ddaee84a29",
@@ -660,7 +673,8 @@
       "orderId": null,
       "orderStatus": "skipped",
       "errorMessage": null,
-      "createdAt": "2026-11-30T16:46:22.590+09:00"
+      "createdAt": "2026-11-30T16:46:22.590+09:00",
+      "symbolName": "M83"
      },
      {
       "logId": "jdg_627e9f1eb258",
@@ -700,7 +714,8 @@
       "orderId": null,
       "orderStatus": "skipped",
       "errorMessage": null,
-      "createdAt": "2026-11-30T16:46:22.589+09:00"
+      "createdAt": "2026-11-30T16:46:22.589+09:00",
+      "symbolName": "큐라티스"
      },
      {
       "logId": "jdg_8eb23b46fb7e",
@@ -740,7 +755,8 @@
       "orderId": null,
       "orderStatus": "skipped",
       "errorMessage": null,
-      "createdAt": "2026-11-30T16:46:22.587+09:00"
+      "createdAt": "2026-11-30T16:46:22.587+09:00",
+      "symbolName": "포메탈"
      },
      {
       "logId": "jdg_0a3642f2380a",
@@ -780,7 +796,8 @@
       "orderId": null,
       "orderStatus": "skipped",
       "errorMessage": null,
-      "createdAt": "2026-11-30T16:46:22.586+09:00"
+      "createdAt": "2026-11-30T16:46:22.586+09:00",
+      "symbolName": "가비아"
      },
      {
       "logId": "jdg_eb4d933257a3",
@@ -820,7 +837,8 @@
       "orderId": null,
       "orderStatus": "skipped",
       "errorMessage": null,
-      "createdAt": "2026-11-30T16:46:22.585+09:00"
+      "createdAt": "2026-11-30T16:46:22.585+09:00",
+      "symbolName": "리튬포어스"
      },
      {
       "logId": "jdg_1566babbc94a",
@@ -860,7 +878,8 @@
       "orderId": null,
       "orderStatus": "skipped",
       "errorMessage": null,
-      "createdAt": "2026-11-30T16:46:22.584+09:00"
+      "createdAt": "2026-11-30T16:46:22.584+09:00",
+      "symbolName": "한국정보인증"
      },
      {
       "logId": "jdg_353a5dba3634",
@@ -900,7 +919,8 @@
       "orderId": null,
       "orderStatus": "skipped",
       "errorMessage": null,
-      "createdAt": "2026-11-30T16:46:22.583+09:00"
+      "createdAt": "2026-11-30T16:46:22.583+09:00",
+      "symbolName": "디씨엠"
      },
      {
       "logId": "jdg_c8c16e664efe",
@@ -940,7 +960,8 @@
       "orderId": null,
       "orderStatus": "skipped",
       "errorMessage": null,
-      "createdAt": "2026-11-30T16:46:22.582+09:00"
+      "createdAt": "2026-11-30T16:46:22.582+09:00",
+      "symbolName": "계룡건설"
      },
      {
       "logId": "jdg_b111a4d87dce",
@@ -980,7 +1001,8 @@
       "orderId": null,
       "orderStatus": "skipped",
       "errorMessage": null,
-      "createdAt": "2026-11-30T16:46:22.576+09:00"
+      "createdAt": "2026-11-30T16:46:22.576+09:00",
+      "symbolName": "진양산업"
      },
      {
       "logId": "jdg_89824e6a02fe",
@@ -1017,7 +1039,8 @@
       "orderId": "od_cec4823786a6",
       "orderStatus": "filled",
       "errorMessage": null,
-      "createdAt": "2026-11-27T16:46:17.466+09:00"
+      "createdAt": "2026-11-27T16:46:17.466+09:00",
+      "symbolName": "M83"
      },
      {
       "logId": "jdg_c976418fc667",
@@ -1054,7 +1077,8 @@
       "orderId": null,
       "orderStatus": "skipped",
       "errorMessage": null,
-      "createdAt": "2026-11-27T16:46:17.460+09:00"
+      "createdAt": "2026-11-27T16:46:17.460+09:00",
+      "symbolName": "큐라티스"
      },
      {
       "logId": "jdg_344b97948c4d",
@@ -1091,7 +1115,8 @@
       "orderId": null,
       "orderStatus": "skipped",
       "errorMessage": null,
-      "createdAt": "2026-11-27T16:46:17.458+09:00"
+      "createdAt": "2026-11-27T16:46:17.458+09:00",
+      "symbolName": "리튬포어스"
      },
      {
       "logId": "jdg_c5057665d96b",
@@ -1128,7 +1153,8 @@
       "orderId": null,
       "orderStatus": "skipped",
       "errorMessage": null,
-      "createdAt": "2026-11-27T16:46:17.457+09:00"
+      "createdAt": "2026-11-27T16:46:17.457+09:00",
+      "symbolName": "한국정보인증"
      },
      {
       "logId": "jdg_162f370a54cb",
@@ -1165,7 +1191,8 @@
       "orderId": null,
       "orderStatus": "skipped",
       "errorMessage": null,
-      "createdAt": "2026-11-27T16:46:17.455+09:00"
+      "createdAt": "2026-11-27T16:46:17.455+09:00",
+      "symbolName": "진양산업"
      },
      {
       "logId": "jdg_d6a79be2567f",
@@ -1202,7 +1229,8 @@
       "orderId": "od_f49b85af79bd",
       "orderStatus": "filled",
       "errorMessage": null,
-      "createdAt": "2026-11-27T16:46:17.452+09:00"
+      "createdAt": "2026-11-27T16:46:17.452+09:00",
+      "symbolName": "루닛"
      },
      {
       "logId": "jdg_a2e1e1e4cf7a",
@@ -1239,7 +1267,8 @@
       "orderId": null,
       "orderStatus": "skipped",
       "errorMessage": null,
-      "createdAt": "2026-11-27T16:46:17.437+09:00"
+      "createdAt": "2026-11-27T16:46:17.437+09:00",
+      "symbolName": "포메탈"
      },
      {
       "logId": "jdg_3a5bb3f4d4fe",
@@ -1276,7 +1305,8 @@
       "orderId": null,
       "orderStatus": "skipped",
       "errorMessage": null,
-      "createdAt": "2026-11-27T16:46:17.435+09:00"
+      "createdAt": "2026-11-27T16:46:17.435+09:00",
+      "symbolName": "가비아"
      },
      {
       "logId": "jdg_0ee91b5563bd",
@@ -1313,7 +1343,8 @@
       "orderId": null,
       "orderStatus": "skipped",
       "errorMessage": null,
-      "createdAt": "2026-11-27T16:46:17.434+09:00"
+      "createdAt": "2026-11-27T16:46:17.434+09:00",
+      "symbolName": "디씨엠"
      },
      {
       "logId": "jdg_fc4c4bfb1a3a",
@@ -1350,7 +1381,8 @@
       "orderId": null,
       "orderStatus": "skipped",
       "errorMessage": null,
-      "createdAt": "2026-11-27T16:46:17.427+09:00"
+      "createdAt": "2026-11-27T16:46:17.427+09:00",
+      "symbolName": "계룡건설"
      },
      {
       "logId": "jdg_3be6b7127a84",
@@ -1388,7 +1420,8 @@
       "orderId": "od_7b9d28c5cf23",
       "orderStatus": "filled",
       "errorMessage": null,
-      "createdAt": "2026-11-26T16:46:07.334+09:00"
+      "createdAt": "2026-11-26T16:46:07.334+09:00",
+      "symbolName": "포메탈"
      },
      {
       "logId": "jdg_35bacde02451",
@@ -1426,7 +1459,8 @@
       "orderId": "od_f8ee8e39c3df",
       "orderStatus": "filled",
       "errorMessage": null,
-      "createdAt": "2026-11-26T16:46:07.328+09:00"
+      "createdAt": "2026-11-26T16:46:07.328+09:00",
+      "symbolName": "리튬포어스"
      },
      {
       "logId": "jdg_a2f6993d5715",
@@ -1464,7 +1498,8 @@
       "orderId": "od_7166007c9cf2",
       "orderStatus": "filled",
       "errorMessage": null,
-      "createdAt": "2026-11-26T16:46:07.324+09:00"
+      "createdAt": "2026-11-26T16:46:07.324+09:00",
+      "symbolName": "루닛"
      },
      {
       "logId": "jdg_72c52993baeb",
@@ -1502,7 +1537,8 @@
       "orderId": null,
       "orderStatus": "skipped",
       "errorMessage": null,
-      "createdAt": "2026-11-26T16:46:07.273+09:00"
+      "createdAt": "2026-11-26T16:46:07.273+09:00",
+      "symbolName": "큐라티스"
      },
      {
       "logId": "jdg_7a7811e01b91",
@@ -1540,7 +1576,8 @@
       "orderId": null,
       "orderStatus": "skipped",
       "errorMessage": null,
-      "createdAt": "2026-11-26T16:46:07.269+09:00"
+      "createdAt": "2026-11-26T16:46:07.269+09:00",
+      "symbolName": "가비아"
      },
      {
       "logId": "jdg_217f8c3c9e93",
@@ -1578,7 +1615,8 @@
       "orderId": null,
       "orderStatus": "skipped",
       "errorMessage": null,
-      "createdAt": "2026-11-26T16:46:07.267+09:00"
+      "createdAt": "2026-11-26T16:46:07.267+09:00",
+      "symbolName": "한국정보인증"
      },
      {
       "logId": "jdg_0eeb38bd1552",
@@ -1616,7 +1654,8 @@
       "orderId": null,
       "orderStatus": "skipped",
       "errorMessage": null,
-      "createdAt": "2026-11-26T16:46:07.264+09:00"
+      "createdAt": "2026-11-26T16:46:07.264+09:00",
+      "symbolName": "디씨엠"
      },
      {
       "logId": "jdg_aa8200dc8685",
@@ -1654,7 +1693,8 @@
       "orderId": null,
       "orderStatus": "skipped",
       "errorMessage": null,
-      "createdAt": "2026-11-26T16:46:07.261+09:00"
+      "createdAt": "2026-11-26T16:46:07.261+09:00",
+      "symbolName": "계룡건설"
      },
      {
       "logId": "jdg_6ddfb1a08a53",
@@ -1692,7 +1732,8 @@
       "orderId": null,
       "orderStatus": "skipped",
       "errorMessage": null,
-      "createdAt": "2026-11-26T16:46:07.250+09:00"
+      "createdAt": "2026-11-26T16:46:07.250+09:00",
+      "symbolName": "진양산업"
      },
      {
       "logId": "jdg_eb1646f6a211",
@@ -1730,7 +1771,8 @@
       "orderId": null,
       "orderStatus": "skipped",
       "errorMessage": null,
-      "createdAt": "2026-11-24T10:45:23.288+09:00"
+      "createdAt": "2026-11-24T10:45:23.288+09:00",
+      "symbolName": "롯데칠성음료"
      },
      {
       "logId": "jdg_b0e65bbd145d",
@@ -1768,7 +1810,8 @@
       "orderId": null,
       "orderStatus": "skipped",
       "errorMessage": null,
-      "createdAt": "2026-11-24T10:45:23.285+09:00"
+      "createdAt": "2026-11-24T10:45:23.285+09:00",
+      "symbolName": "미원화학"
      },
      {
       "logId": "jdg_7e4fc5961d49",
@@ -1806,7 +1849,8 @@
       "orderId": null,
       "orderStatus": "skipped",
       "errorMessage": null,
-      "createdAt": "2026-11-24T10:45:23.280+09:00"
+      "createdAt": "2026-11-24T10:45:23.280+09:00",
+      "symbolName": "스튜디오드래곤"
      },
      {
       "logId": "jdg_ad772204f379",
@@ -1844,7 +1888,8 @@
       "orderId": null,
       "orderStatus": "skipped",
       "errorMessage": null,
-      "createdAt": "2026-11-24T10:45:23.276+09:00"
+      "createdAt": "2026-11-24T10:45:23.276+09:00",
+      "symbolName": "큐라티스"
      },
      {
       "logId": "jdg_029692427b13",
@@ -1882,7 +1927,8 @@
       "orderId": "od_e1b1cad00d0f",
       "orderStatus": "filled",
       "errorMessage": null,
-      "createdAt": "2026-11-24T10:45:23.272+09:00"
+      "createdAt": "2026-11-24T10:45:23.272+09:00",
+      "symbolName": "루닛"
      },
      {
       "logId": "jdg_d7a753765b8b",
@@ -1920,7 +1966,8 @@
       "orderId": "od_99d037fdb99c",
       "orderStatus": "filled",
       "errorMessage": null,
-      "createdAt": "2026-11-24T10:45:23.262+09:00"
+      "createdAt": "2026-11-24T10:45:23.262+09:00",
+      "symbolName": "케이아이엔엑스"
      },
      {
       "logId": "jdg_c8b4d176cce7",
@@ -1958,7 +2005,8 @@
       "orderId": null,
       "orderStatus": "skipped",
       "errorMessage": null,
-      "createdAt": "2026-11-24T10:45:23.238+09:00"
+      "createdAt": "2026-11-24T10:45:23.238+09:00",
+      "symbolName": "가비아"
      },
      {
       "logId": "jdg_e387358e13e5",
@@ -1996,7 +2044,8 @@
       "orderId": null,
       "orderStatus": "skipped",
       "errorMessage": null,
-      "createdAt": "2026-11-24T10:45:23.234+09:00"
+      "createdAt": "2026-11-24T10:45:23.234+09:00",
+      "symbolName": "한국정보인증"
      },
      {
       "logId": "jdg_6a06ade6082b",
@@ -2034,7 +2083,8 @@
       "orderId": null,
       "orderStatus": "skipped",
       "errorMessage": null,
-      "createdAt": "2026-11-24T10:45:23.232+09:00"
+      "createdAt": "2026-11-24T10:45:23.232+09:00",
+      "symbolName": "디씨엠"
      },
      {
       "logId": "jdg_5e53d36dd11c",
@@ -2072,7 +2122,8 @@
       "orderId": null,
       "orderStatus": "skipped",
       "errorMessage": null,
-      "createdAt": "2026-11-24T10:45:23.228+09:00"
+      "createdAt": "2026-11-24T10:45:23.228+09:00",
+      "symbolName": "계룡건설"
      },
      {
       "logId": "jdg_d17e23d0855f",
@@ -2110,7 +2161,8 @@
       "orderId": null,
       "orderStatus": "skipped",
       "errorMessage": null,
-      "createdAt": "2026-11-24T10:45:23.222+09:00"
+      "createdAt": "2026-11-24T10:45:23.222+09:00",
+      "symbolName": "진양산업"
      },
      {
       "logId": "jdg_980fb6ef3fdb",
@@ -2147,7 +2199,8 @@
       "orderId": "od_6a676b9ae883",
       "orderStatus": "filled",
       "errorMessage": null,
-      "createdAt": "2026-11-20T20:15:32.757+09:00"
+      "createdAt": "2026-11-20T20:15:32.757+09:00",
+      "symbolName": "큐라티스"
      },
      {
       "logId": "jdg_49d7a6cdcce3",
@@ -2184,7 +2237,8 @@
       "orderId": null,
       "orderStatus": "skipped",
       "errorMessage": null,
-      "createdAt": "2026-11-20T20:15:32.754+09:00"
+      "createdAt": "2026-11-20T20:15:32.754+09:00",
+      "symbolName": "루닛"
      },
      {
       "logId": "jdg_b7ea536e4564",
@@ -2221,7 +2275,8 @@
       "orderId": null,
       "orderStatus": "skipped",
       "errorMessage": null,
-      "createdAt": "2026-11-20T20:15:32.752+09:00"
+      "createdAt": "2026-11-20T20:15:32.752+09:00",
+      "symbolName": "케이아이엔엑스"
      },
      {
       "logId": "jdg_ad96a2478b84",
@@ -2258,7 +2313,8 @@
       "orderId": null,
       "orderStatus": "skipped",
       "errorMessage": null,
-      "createdAt": "2026-11-20T20:15:32.751+09:00"
+      "createdAt": "2026-11-20T20:15:32.751+09:00",
+      "symbolName": "가비아"
      },
      {
       "logId": "jdg_722cba926799",
@@ -2295,7 +2351,8 @@
       "orderId": null,
       "orderStatus": "skipped",
       "errorMessage": null,
-      "createdAt": "2026-11-20T20:15:32.750+09:00"
+      "createdAt": "2026-11-20T20:15:32.750+09:00",
+      "symbolName": "한국정보인증"
      },
      {
       "logId": "jdg_f8ae0c04e706",
@@ -2332,7 +2389,8 @@
       "orderId": null,
       "orderStatus": "skipped",
       "errorMessage": null,
-      "createdAt": "2026-11-20T20:15:32.749+09:00"
+      "createdAt": "2026-11-20T20:15:32.749+09:00",
+      "symbolName": "디씨엠"
      },
      {
       "logId": "jdg_6d4fbbc99320",
@@ -2369,7 +2427,8 @@
       "orderId": null,
       "orderStatus": "skipped",
       "errorMessage": null,
-      "createdAt": "2026-11-20T20:15:32.748+09:00"
+      "createdAt": "2026-11-20T20:15:32.748+09:00",
+      "symbolName": "계룡건설"
      },
      {
       "logId": "jdg_57ccecdcb544",
@@ -2406,7 +2465,8 @@
       "orderId": null,
       "orderStatus": "skipped",
       "errorMessage": null,
-      "createdAt": "2026-11-20T20:15:32.745+09:00"
+      "createdAt": "2026-11-20T20:15:32.745+09:00",
+      "symbolName": "진양산업"
      },
      {
       "logId": "jdg_eda83257cc03",
@@ -2440,7 +2500,8 @@
       "orderId": "od_1fbe99ea9766",
       "orderStatus": "filled",
       "errorMessage": null,
-      "createdAt": "2026-11-20T20:13:42.923+09:00"
+      "createdAt": "2026-11-20T20:13:42.923+09:00",
+      "symbolName": "디씨엠"
      },
      {
       "logId": "jdg_bd005d9f0f3b",
@@ -2474,7 +2535,8 @@
       "orderId": "od_21b087178b8d",
       "orderStatus": "filled",
       "errorMessage": null,
-      "createdAt": "2026-11-20T20:13:42.920+09:00"
+      "createdAt": "2026-11-20T20:13:42.920+09:00",
+      "symbolName": "루닛"
      },
      {
       "logId": "jdg_aa159a847f14",
@@ -2508,7 +2570,8 @@
       "orderId": null,
       "orderStatus": "skipped",
       "errorMessage": null,
-      "createdAt": "2026-11-20T20:13:42.916+09:00"
+      "createdAt": "2026-11-20T20:13:42.916+09:00",
+      "symbolName": "케이아이엔엑스"
      },
      {
       "logId": "jdg_77eb6e3b99e7",
@@ -2542,7 +2605,8 @@
       "orderId": null,
       "orderStatus": "skipped",
       "errorMessage": null,
-      "createdAt": "2026-11-20T20:13:42.914+09:00"
+      "createdAt": "2026-11-20T20:13:42.914+09:00",
+      "symbolName": "가비아"
      },
      {
       "logId": "jdg_8af5f09376e5",
@@ -2576,7 +2640,8 @@
       "orderId": null,
       "orderStatus": "skipped",
       "errorMessage": null,
-      "createdAt": "2026-11-20T20:13:42.913+09:00"
+      "createdAt": "2026-11-20T20:13:42.913+09:00",
+      "symbolName": "한국정보인증"
      },
      {
       "logId": "jdg_811092a235d2",
@@ -2610,7 +2675,8 @@
       "orderId": null,
       "orderStatus": "skipped",
       "errorMessage": null,
-      "createdAt": "2026-11-20T20:13:42.912+09:00"
+      "createdAt": "2026-11-20T20:13:42.912+09:00",
+      "symbolName": "진양산업"
      },
      {
       "logId": "jdg_b2ddd4eaab05",
@@ -2644,7 +2710,8 @@
       "orderId": null,
       "orderStatus": "skipped",
       "errorMessage": null,
-      "createdAt": "2026-11-20T20:13:42.909+09:00"
+      "createdAt": "2026-11-20T20:13:42.909+09:00",
+      "symbolName": "계룡건설"
      },
      {
       "logId": "jdg_ad0bf99215b3",
@@ -2679,7 +2746,8 @@
       "orderId": null,
       "orderStatus": "skipped",
       "errorMessage": null,
-      "createdAt": "2026-11-20T20:11:35.295+09:00"
+      "createdAt": "2026-11-20T20:11:35.295+09:00",
+      "symbolName": "케이아이엔엑스"
      },
      {
       "logId": "jdg_3fb707f610e5",
@@ -2714,7 +2782,8 @@
       "orderId": null,
       "orderStatus": "skipped",
       "errorMessage": null,
-      "createdAt": "2026-11-20T20:11:35.293+09:00"
+      "createdAt": "2026-11-20T20:11:35.293+09:00",
+      "symbolName": "가비아"
      },
      {
       "logId": "jdg_3b9e3f5a38a1",
@@ -2749,7 +2818,8 @@
       "orderId": null,
       "orderStatus": "skipped",
       "errorMessage": null,
-      "createdAt": "2026-11-20T20:11:35.291+09:00"
+      "createdAt": "2026-11-20T20:11:35.291+09:00",
+      "symbolName": "한국정보인증"
      },
      {
       "logId": "jdg_4ea772243705",
@@ -2784,7 +2854,8 @@
       "orderId": null,
       "orderStatus": "skipped",
       "errorMessage": null,
-      "createdAt": "2026-11-20T20:11:35.289+09:00"
+      "createdAt": "2026-11-20T20:11:35.289+09:00",
+      "symbolName": "계룡건설"
      },
      {
       "logId": "jdg_fef3dbe880d1",
@@ -2819,7 +2890,8 @@
       "orderId": null,
       "orderStatus": "skipped",
       "errorMessage": null,
-      "createdAt": "2026-11-20T20:11:35.283+09:00"
+      "createdAt": "2026-11-20T20:11:35.283+09:00",
+      "symbolName": "진양산업"
      },
      {
       "logId": "jdg_2f6210a19c98",
@@ -2852,7 +2924,8 @@
       "orderId": "od_64cb93750492",
       "orderStatus": "filled",
       "errorMessage": null,
-      "createdAt": "2026-11-20T14:39:47.745+09:00"
+      "createdAt": "2026-11-20T14:39:47.745+09:00",
+      "symbolName": "계룡건설"
      },
      {
       "logId": "jdg_56eb58dede28",
@@ -2885,7 +2958,8 @@
       "orderId": "od_f5d5ac90cf88",
       "orderStatus": "filled",
       "errorMessage": null,
-      "createdAt": "2026-11-20T14:39:47.742+09:00"
+      "createdAt": "2026-11-20T14:39:47.742+09:00",
+      "symbolName": "진양산업"
      },
      {
       "logId": "jdg_2712b38aac87",
@@ -2918,7 +2992,8 @@
       "orderId": "od_151bd15aef40",
       "orderStatus": "filled",
       "errorMessage": null,
-      "createdAt": "2026-11-20T14:39:47.740+09:00"
+      "createdAt": "2026-11-20T14:39:47.740+09:00",
+      "symbolName": "가비아"
      },
      {
       "logId": "jdg_cde32b5b4fa6",
@@ -2951,7 +3026,8 @@
       "orderId": "od_1f98dd12d485",
       "orderStatus": "filled",
       "errorMessage": null,
-      "createdAt": "2026-11-20T14:39:47.737+09:00"
+      "createdAt": "2026-11-20T14:39:47.737+09:00",
+      "symbolName": "한국정보인증"
      },
      {
       "logId": "jdg_8af7ff4a3f68",
@@ -2984,7 +3060,8 @@
       "orderId": "od_e3d70a240115",
       "orderStatus": "filled",
       "errorMessage": null,
-      "createdAt": "2026-11-20T14:39:47.730+09:00"
+      "createdAt": "2026-11-20T14:39:47.730+09:00",
+      "symbolName": "케이아이엔엑스"
      },
      {
       "logId": "jdg_e6bd6461a53b",
@@ -3017,7 +3094,8 @@
       "orderId": null,
       "orderStatus": "skipped",
       "errorMessage": null,
-      "createdAt": "2026-11-20T14:38:47.499+09:00"
+      "createdAt": "2026-11-20T14:38:47.499+09:00",
+      "symbolName": "상신전자"
      }
     ]
    },
@@ -3131,7 +3209,8 @@
       "orderId": "od_022987f3bc09",
       "orderStatus": "filled",
       "errorMessage": null,
-      "createdAt": "2026-11-30T16:48:58.419+09:00"
+      "createdAt": "2026-11-30T16:48:58.419+09:00",
+      "symbolName": "유비쿼스"
      },
      {
       "logId": "jdg_27a5827eb70f",
@@ -3165,7 +3244,8 @@
       "orderId": null,
       "orderStatus": "skipped",
       "errorMessage": null,
-      "createdAt": "2026-11-30T16:48:58.031+09:00"
+      "createdAt": "2026-11-30T16:48:58.031+09:00",
+      "symbolName": "폴레드"
      },
      {
       "logId": "jdg_071ffbe9ea21",
@@ -3199,7 +3279,8 @@
       "orderId": null,
       "orderStatus": "skipped",
       "errorMessage": null,
-      "createdAt": "2026-11-30T16:48:58.030+09:00"
+      "createdAt": "2026-11-30T16:48:58.030+09:00",
+      "symbolName": "파마리서치"
      },
      {
       "logId": "jdg_b6bcf6ebc977",
@@ -3233,7 +3314,8 @@
       "orderId": null,
       "orderStatus": "skipped",
       "errorMessage": null,
-      "createdAt": "2026-11-30T16:48:58.029+09:00"
+      "createdAt": "2026-11-30T16:48:58.029+09:00",
+      "symbolName": "제닉"
      },
      {
       "logId": "jdg_18a5e8dc3328",
@@ -3267,7 +3349,8 @@
       "orderId": null,
       "orderStatus": "skipped",
       "errorMessage": null,
-      "createdAt": "2026-11-30T16:48:58.027+09:00"
+      "createdAt": "2026-11-30T16:48:58.027+09:00",
+      "symbolName": "코세스"
      },
      {
       "logId": "jdg_689ae0a08c7f",
@@ -3300,7 +3383,8 @@
       "orderId": null,
       "orderStatus": "skipped",
       "errorMessage": null,
-      "createdAt": "2026-11-27T16:48:41.722+09:00"
+      "createdAt": "2026-11-27T16:48:41.722+09:00",
+      "symbolName": "유비쿼스"
      },
      {
       "logId": "jdg_65a9e54bb522",
@@ -3333,7 +3417,8 @@
       "orderId": null,
       "orderStatus": "skipped",
       "errorMessage": null,
-      "createdAt": "2026-11-27T16:48:41.125+09:00"
+      "createdAt": "2026-11-27T16:48:41.125+09:00",
+      "symbolName": "삼성바이오로직스"
      },
      {
       "logId": "jdg_8a0258c7ec7a",
@@ -3366,7 +3451,8 @@
       "orderId": null,
       "orderStatus": "skipped",
       "errorMessage": null,
-      "createdAt": "2026-11-27T16:48:40.411+09:00"
+      "createdAt": "2026-11-27T16:48:40.411+09:00",
+      "symbolName": "폴레드"
      },
      {
       "logId": "jdg_8776f22c5ba8",
@@ -3399,7 +3485,8 @@
       "orderId": null,
       "orderStatus": "skipped",
       "errorMessage": null,
-      "createdAt": "2026-11-27T16:48:40.409+09:00"
+      "createdAt": "2026-11-27T16:48:40.409+09:00",
+      "symbolName": "파마리서치"
      },
      {
       "logId": "jdg_5a48cea2c253",
@@ -3432,7 +3519,8 @@
       "orderId": null,
       "orderStatus": "skipped",
       "errorMessage": null,
-      "createdAt": "2026-11-27T16:48:40.406+09:00"
+      "createdAt": "2026-11-27T16:48:40.406+09:00",
+      "symbolName": "제닉"
      },
      {
       "logId": "jdg_30e7dae76e8a",
@@ -3465,7 +3553,8 @@
       "orderId": null,
       "orderStatus": "skipped",
       "errorMessage": null,
-      "createdAt": "2026-11-27T16:48:40.402+09:00"
+      "createdAt": "2026-11-27T16:48:40.402+09:00",
+      "symbolName": "코세스"
      },
      {
       "logId": "jdg_ab8a9cdf9a15",
@@ -3499,7 +3588,8 @@
       "orderId": null,
       "orderStatus": "skipped",
       "errorMessage": null,
-      "createdAt": "2026-11-26T16:50:11.755+09:00"
+      "createdAt": "2026-11-26T16:50:11.755+09:00",
+      "symbolName": "에이피알"
      },
      {
       "logId": "jdg_13ac2f58ffd3",
@@ -3533,7 +3623,8 @@
       "orderId": null,
       "orderStatus": "skipped",
       "errorMessage": null,
-      "createdAt": "2026-11-26T16:50:11.552+09:00"
+      "createdAt": "2026-11-26T16:50:11.552+09:00",
+      "symbolName": "유비쿼스"
      },
      {
       "logId": "jdg_5c55b0280244",
@@ -3567,7 +3658,8 @@
       "orderId": null,
       "orderStatus": "skipped",
       "errorMessage": null,
-      "createdAt": "2026-11-26T16:50:11.046+09:00"
+      "createdAt": "2026-11-26T16:50:11.046+09:00",
+      "symbolName": "삼성바이오로직스"
      },
      {
       "logId": "jdg_8ce16c3fa95b",
@@ -3601,7 +3693,8 @@
       "orderId": "od_dd31e0cfe099",
       "orderStatus": "filled",
       "errorMessage": null,
-      "createdAt": "2026-11-26T16:50:10.383+09:00"
+      "createdAt": "2026-11-26T16:50:10.383+09:00",
+      "symbolName": "폴레드"
      },
      {
       "logId": "jdg_b7eebdd2292e",
@@ -3635,7 +3728,8 @@
       "orderId": null,
       "orderStatus": "skipped",
       "errorMessage": null,
-      "createdAt": "2026-11-26T16:50:10.313+09:00"
+      "createdAt": "2026-11-26T16:50:10.313+09:00",
+      "symbolName": "파마리서치"
      },
      {
       "logId": "jdg_384effadab27",
@@ -3669,7 +3763,8 @@
       "orderId": null,
       "orderStatus": "skipped",
       "errorMessage": null,
-      "createdAt": "2026-11-26T16:50:10.311+09:00"
+      "createdAt": "2026-11-26T16:50:10.311+09:00",
+      "symbolName": "제닉"
      },
      {
       "logId": "jdg_dcc8c06b65d9",
@@ -3703,7 +3798,8 @@
       "orderId": null,
       "orderStatus": "skipped",
       "errorMessage": null,
-      "createdAt": "2026-11-26T16:50:10.308+09:00"
+      "createdAt": "2026-11-26T16:50:10.308+09:00",
+      "symbolName": "코세스"
      },
      {
       "logId": "jdg_f52174056fd4",
@@ -3736,7 +3832,8 @@
       "orderId": null,
       "orderStatus": "skipped",
       "errorMessage": null,
-      "createdAt": "2026-11-20T14:51:01.681+09:00"
+      "createdAt": "2026-11-20T14:51:01.681+09:00",
+      "symbolName": "유비쿼스"
      },
      {
       "logId": "jdg_8efdcb6b42a0",
@@ -3769,7 +3866,8 @@
       "orderId": null,
       "orderStatus": "skipped",
       "errorMessage": null,
-      "createdAt": "2026-11-20T14:51:01.038+09:00"
+      "createdAt": "2026-11-20T14:51:01.038+09:00",
+      "symbolName": "삼성바이오로직스"
      },
      {
       "logId": "jdg_989363fb8987",
@@ -3802,7 +3900,8 @@
       "orderId": null,
       "orderStatus": "skipped",
       "errorMessage": null,
-      "createdAt": "2026-11-20T14:51:00.291+09:00"
+      "createdAt": "2026-11-20T14:51:00.291+09:00",
+      "symbolName": "에이피알"
      },
      {
       "logId": "jdg_c8cfa722ba5b",
@@ -3835,7 +3934,8 @@
       "orderId": "od_e57303e0c994",
       "orderStatus": "filled",
       "errorMessage": null,
-      "createdAt": "2026-11-20T14:50:59.968+09:00"
+      "createdAt": "2026-11-20T14:50:59.968+09:00",
+      "symbolName": "코세스"
      },
      {
       "logId": "jdg_ac8d32666649",
@@ -3868,7 +3968,8 @@
       "orderId": "od_87eab1d476cd",
       "orderStatus": "filled",
       "errorMessage": null,
-      "createdAt": "2026-11-20T14:50:59.412+09:00"
+      "createdAt": "2026-11-20T14:50:59.412+09:00",
+      "symbolName": "제닉"
      },
      {
       "logId": "jdg_0c60ffb6a2cc",
@@ -3901,7 +4002,8 @@
       "orderId": "od_3fb49f3781d4",
       "orderStatus": "filled",
       "errorMessage": null,
-      "createdAt": "2026-11-20T14:50:58.773+09:00"
+      "createdAt": "2026-11-20T14:50:58.773+09:00",
+      "symbolName": "파마리서치"
      }
     ]
    },
@@ -3974,7 +4076,8 @@
       "orderId": null,
       "orderStatus": "skipped",
       "errorMessage": null,
-      "createdAt": "2026-11-30T16:47:40.314+09:00"
+      "createdAt": "2026-11-30T16:47:40.314+09:00",
+      "symbolName": "레인보우로보틱스"
      },
      {
       "logId": "jdg_926253dd4d0d",
@@ -4007,7 +4110,8 @@
       "orderId": null,
       "orderStatus": "skipped",
       "errorMessage": null,
-      "createdAt": "2026-11-30T16:47:39.964+09:00"
+      "createdAt": "2026-11-30T16:47:39.964+09:00",
+      "symbolName": "SK스퀘어"
      },
      {
       "logId": "jdg_8c57aeb4bac0",
@@ -4040,7 +4144,8 @@
       "orderId": null,
       "orderStatus": "skipped",
       "errorMessage": null,
-      "createdAt": "2026-11-30T16:47:39.638+09:00"
+      "createdAt": "2026-11-30T16:47:39.638+09:00",
+      "symbolName": "SK하이닉스"
      },
      {
       "logId": "jdg_b2d824972cdd",
@@ -4073,7 +4178,8 @@
       "orderId": null,
       "orderStatus": "failed",
       "errorMessage": "Error: HTTP 400 http://127.0.0.1:3041/v1/accounts/ac_e0ce4bd8db76/orders: {\"ok\":false,\"error\":{\"code\":\"unaffordable\",\"message\":\"주문 금액/잔고로는 1주도 살 수 없습니다\",\"amountKrw\":250000,\"cashKrw\":258528,\"priceKrw\":",
-      "createdAt": "2026-11-30T16:47:39.164+09:00"
+      "createdAt": "2026-11-30T16:47:39.164+09:00",
+      "symbolName": "키움증권"
      },
      {
       "logId": "jdg_14be059d67ba",
@@ -4106,7 +4212,8 @@
       "orderId": "od_4325d89f167e",
       "orderStatus": "filled",
       "errorMessage": null,
-      "createdAt": "2026-11-30T16:47:38.768+09:00"
+      "createdAt": "2026-11-30T16:47:38.768+09:00",
+      "symbolName": "넵튠"
      },
      {
       "logId": "jdg_03954632f88e",
@@ -4139,7 +4246,8 @@
       "orderId": null,
       "orderStatus": "skipped",
       "errorMessage": null,
-      "createdAt": "2026-11-30T16:47:38.756+09:00"
+      "createdAt": "2026-11-30T16:47:38.756+09:00",
+      "symbolName": "삼성전자"
      },
      {
       "logId": "jdg_9c647bb8b326",
@@ -4174,7 +4282,8 @@
       "orderId": null,
       "orderStatus": "skipped",
       "errorMessage": null,
-      "createdAt": "2026-11-27T16:47:35.438+09:00"
+      "createdAt": "2026-11-27T16:47:35.438+09:00",
+      "symbolName": "로보티즈"
      },
      {
       "logId": "jdg_df96201b6464",
@@ -4209,7 +4318,8 @@
       "orderId": null,
       "orderStatus": "skipped",
       "errorMessage": null,
-      "createdAt": "2026-11-27T16:47:34.963+09:00"
+      "createdAt": "2026-11-27T16:47:34.963+09:00",
+      "symbolName": "삼성전기"
      },
      {
       "logId": "jdg_2454e7cb4281",
@@ -4244,7 +4354,8 @@
       "orderId": null,
       "orderStatus": "skipped",
       "errorMessage": null,
-      "createdAt": "2026-11-27T16:47:34.402+09:00"
+      "createdAt": "2026-11-27T16:47:34.402+09:00",
+      "symbolName": "주성엔지니어링"
      },
      {
       "logId": "jdg_5cbce2df5967",
@@ -4279,7 +4390,8 @@
       "orderId": null,
       "orderStatus": "skipped",
       "errorMessage": null,
-      "createdAt": "2026-11-27T16:47:33.878+09:00"
+      "createdAt": "2026-11-27T16:47:33.878+09:00",
+      "symbolName": "안랩"
      },
      {
       "logId": "jdg_1f4c7d3603dd",
@@ -4314,7 +4426,8 @@
       "orderId": null,
       "orderStatus": "skipped",
       "errorMessage": null,
-      "createdAt": "2026-11-27T16:47:33.261+09:00"
+      "createdAt": "2026-11-27T16:47:33.261+09:00",
+      "symbolName": "레인보우로보틱스"
      },
      {
       "logId": "jdg_05ab88c00959",
@@ -4349,7 +4462,8 @@
       "orderId": null,
       "orderStatus": "skipped",
       "errorMessage": null,
-      "createdAt": "2026-11-27T16:47:32.940+09:00"
+      "createdAt": "2026-11-27T16:47:32.940+09:00",
+      "symbolName": "SK하이닉스"
      },
      {
       "logId": "jdg_e38845be3de0",
@@ -4384,7 +4498,8 @@
       "orderId": "od_6d54987b7996",
       "orderStatus": "filled",
       "errorMessage": null,
-      "createdAt": "2026-11-27T16:47:32.433+09:00"
+      "createdAt": "2026-11-27T16:47:32.433+09:00",
+      "symbolName": "넵튠"
      },
      {
       "logId": "jdg_5ac6c28e382c",
@@ -4419,7 +4534,8 @@
       "orderId": "od_513112fd1b01",
       "orderStatus": "filled",
       "errorMessage": null,
-      "createdAt": "2026-11-27T16:47:31.949+09:00"
+      "createdAt": "2026-11-27T16:47:31.949+09:00",
+      "symbolName": "삼성전자"
      },
      {
       "logId": "jdg_34df91f4cc86",
@@ -4452,7 +4568,8 @@
       "orderId": null,
       "orderStatus": "skipped",
       "errorMessage": null,
-      "createdAt": "2026-11-26T16:47:32.478+09:00"
+      "createdAt": "2026-11-26T16:47:32.478+09:00",
+      "symbolName": "SK이노베이션"
      },
      {
       "logId": "jdg_02c1357ce9e8",
@@ -4485,7 +4602,8 @@
       "orderId": null,
       "orderStatus": "skipped",
       "errorMessage": null,
-      "createdAt": "2026-11-26T16:47:31.841+09:00"
+      "createdAt": "2026-11-26T16:47:31.841+09:00",
+      "symbolName": "코스맥스"
      },
      {
       "logId": "jdg_7aa772634b1e",
@@ -4518,7 +4636,8 @@
       "orderId": null,
       "orderStatus": "failed",
       "errorMessage": "Error: HTTP 400 http://127.0.0.1:3041/v1/accounts/ac_e0ce4bd8db76/orders: {\"ok\":false,\"error\":{\"code\":\"unaffordable\",\"message\":\"주문 금액/잔고로는 1주도 살 수 없습니다\",\"amountKrw\":250000,\"cashKrw\":972355,\"priceKrw\":",
-      "createdAt": "2026-11-26T16:47:31.266+09:00"
+      "createdAt": "2026-11-26T16:47:31.266+09:00",
+      "symbolName": "삼성전기"
      },
      {
       "logId": "jdg_46b6f4a3d552",
@@ -4551,7 +4670,8 @@
       "orderId": null,
       "orderStatus": "failed",
       "errorMessage": "Error: HTTP 400 http://127.0.0.1:3041/v1/accounts/ac_e0ce4bd8db76/orders: {\"ok\":false,\"error\":{\"code\":\"unaffordable\",\"message\":\"주문 금액/잔고로는 1주도 살 수 없습니다\",\"amountKrw\":600000,\"cashKrw\":972355,\"priceKrw\":",
-      "createdAt": "2026-11-26T16:47:30.752+09:00"
+      "createdAt": "2026-11-26T16:47:30.752+09:00",
+      "symbolName": "SK하이닉스"
      },
      {
       "logId": "jdg_a7c190fa78cb",
@@ -4584,7 +4704,8 @@
       "orderId": "od_ae7bba20e325",
       "orderStatus": "filled",
       "errorMessage": null,
-      "createdAt": "2026-11-26T16:47:30.269+09:00"
+      "createdAt": "2026-11-26T16:47:30.269+09:00",
+      "symbolName": "현대글로비스"
      },
      {
       "logId": "jdg_c7f09133833a",
@@ -4617,7 +4738,8 @@
       "orderId": "od_3a470f8d7c50",
       "orderStatus": "filled",
       "errorMessage": null,
-      "createdAt": "2026-11-26T16:47:30.264+09:00"
+      "createdAt": "2026-11-26T16:47:30.264+09:00",
+      "symbolName": "이수페타시스"
      },
      {
       "logId": "jdg_52fbccc9360c",
@@ -4647,7 +4769,8 @@
       "orderId": null,
       "orderStatus": "skipped",
       "errorMessage": null,
-      "createdAt": "2026-11-20T14:49:04.586+09:00"
+      "createdAt": "2026-11-20T14:49:04.586+09:00",
+      "symbolName": "삼성SDI"
      },
      {
       "logId": "jdg_0cfb15bf2cec",
@@ -4677,7 +4800,8 @@
       "orderId": "od_3e291d5033c9",
       "orderStatus": "filled",
       "errorMessage": null,
-      "createdAt": "2026-11-20T14:49:04.147+09:00"
+      "createdAt": "2026-11-20T14:49:04.147+09:00",
+      "symbolName": "현대글로비스"
      },
      {
       "logId": "jdg_4f9e94c8f62e",
@@ -4707,7 +4831,8 @@
       "orderId": "od_1e88211d0211",
       "orderStatus": "filled",
       "errorMessage": null,
-      "createdAt": "2026-11-20T14:49:03.657+09:00"
+      "createdAt": "2026-11-20T14:49:03.657+09:00",
+      "symbolName": "이수페타시스"
      }
     ]
    },
@@ -4798,7 +4923,8 @@
       "orderId": "od_727a0d1da748",
       "orderStatus": "filled",
       "errorMessage": null,
-      "createdAt": "2026-11-20T12:27:53.351+09:00"
+      "createdAt": "2026-11-20T12:27:53.351+09:00",
+      "symbolName": "진양산업"
      },
      {
       "logId": "jdg_11e84dd16738",
@@ -4829,7 +4955,8 @@
       "orderId": "od_418d21765069",
       "orderStatus": "filled",
       "errorMessage": null,
-      "createdAt": "2026-11-20T12:27:53.348+09:00"
+      "createdAt": "2026-11-20T12:27:53.348+09:00",
+      "symbolName": "상신전자"
      },
      {
       "logId": "jdg_1eb9fdb3ab23",
@@ -4860,7 +4987,8 @@
       "orderId": "od_1cb28d98368b",
       "orderStatus": "filled",
       "errorMessage": null,
-      "createdAt": "2026-11-20T12:27:53.342+09:00"
+      "createdAt": "2026-11-20T12:27:53.342+09:00",
+      "symbolName": "가비아"
      },
      {
       "logId": "jdg_dc5ca2f4e54b",
@@ -4891,12 +5019,13 @@
       "orderId": null,
       "orderStatus": "skipped",
       "errorMessage": null,
-      "createdAt": "2026-11-20T12:27:17.587+09:00"
+      "createdAt": "2026-11-20T12:27:17.587+09:00",
+      "symbolName": "케이아이엔엑스"
      }
     ]
    }
   ],
-  "generatedAt": "2026-12-01T00:02:56Z",
+  "generatedAt": "2026-12-01T00:41:19Z",
   "source": "pop-os-sync"
  }
 }
