@@ -3271,9 +3271,42 @@
      }
     ],
     "statusMessage": {
-     "text": "한국정보인증 라인 예쁘게 올라오는데 큐라티스는 각도가 죽었네. 저건 손절 각도야.",
-     "at": "2026-12-01T12:18+09:00",
-     "fallback": false
+     "text": "보유 8종목 · 평가손익 +14,355원 · 최근 체결 8건",
+     "at": "2026-12-02T16:45+09:00",
+     "fallback": true
+    }
+   },
+   {
+    "slug": "drop-cok",
+    "displayName": "급락콕",
+    "temperament": "역발상형 — 남들이 도망칠 때 떨어진 자리를 줍는 사람",
+    "narrativeGoal": "패닉으로 흔들린 우량주를 찾아, 떨어지는 칼날은 피하고 반등만 챙기기",
+    "principles": [
+     "급락은 이유가 아니라 재료다 — 이유를 모르면 산다의 대상이 아니다",
+     "거래량 터지며 떨어지면 패닉, 거래량 없이 떨어지면 외면 — 둘은 다르다",
+     "5% 미만 하락은 급락이 아니라 소음이다",
+     "떨어지는 칼날은 받지 않는다 — 반등을 기다리지 않고 들어가지 않는다"
+    ],
+    "initialCashKrw": 1000000,
+    "cashGoalKrw": null,
+    "accountId": "ac_379ace590fff",
+    "account": {
+     "accountId": "ac_379ace590fff",
+     "name": "급락콕",
+     "initialCashKrw": 1000000,
+     "cashKrw": 1000000,
+     "createdAt": "2026-12-02T16:45:08.149+09:00",
+     "positionCount": 0,
+     "investedBasisKrw": 0,
+     "realizedPnlTotalKrw": 0,
+     "feeTotalKrw": 0
+    },
+    "positions": [],
+    "judgments": [],
+    "statusMessage": {
+     "text": "전량 현금 · 평가손익 +0원",
+     "at": "2026-12-02T16:45+09:00",
+     "fallback": true
     }
    },
    {
@@ -4517,9 +4550,9 @@
      }
     ],
     "statusMessage": {
-     "text": "현금이 6,409원이네. 5종목 중 4종목 플러스인데 현금이 이 정도면 다음 판단은 못 한다.",
-     "at": "2026-12-01T12:18+09:00",
-     "fallback": false
+     "text": "보유 5종목 · 평가손익 +55,730원 · 최근 체결 6건",
+     "at": "2026-12-02T16:45+09:00",
+     "fallback": true
     }
    },
    {
@@ -5575,9 +5608,9 @@
      }
     ],
     "statusMessage": {
-     "text": "삼성전자 10.7퍼센트 떠 있는데 오늘 나는 아무것도 안 했어. 뉴스는 계속 오는데 손이 안 나가니까 속 터져 죽겠네.",
-     "at": "2026-12-01T12:18+09:00",
-     "fallback": false
+     "text": "보유 3종목 · 평가손익 +81,400원 · 최근 체결 8건",
+     "at": "2026-12-02T16:45+09:00",
+     "fallback": true
     }
    },
    {
@@ -5768,14 +5801,47 @@
      }
     ],
     "statusMessage": {
-     "text": "진양산업이 -6.3%라니, 그 숫자 볼 때마다 속이 쓰려요. 그래도 원칙대로 10%만 넣었으니 버텨볼게요.",
-     "at": "2026-12-01T12:18+09:00",
-     "fallback": false
+     "text": "보유 3종목 · 평가손익 -2,400원 · 최근 체결 3건",
+     "at": "2026-12-02T16:45+09:00",
+     "fallback": true
+    }
+   },
+   {
+    "slug": "volume-cok",
+    "displayName": "거래량콕",
+    "temperament": "수급형 — 가격보다 거래량 막대를 먼저 보는 사람",
+    "narrativeGoal": "물량이 먼저 움직인 자리를 찾아, 소문 매매에 뒷북 치지 않고 남기기",
+    "principles": [
+     "거래량은 거짓말하지 않는다 — 가격은 그릴 수 있어도 물량은 실제 돈이 움직인 것이다",
+     "배율만 보지 않는다 — 가격 방향과 함께 읽는다(보합 + 폭증은 매집, 급락 + 폭증은 출회)",
+     "배율 2배 미만은 거래량이 아니라 숨소리다",
+     "일회성 소형주 터짐은 거래대금으로 거른다"
+    ],
+    "initialCashKrw": 1000000,
+    "cashGoalKrw": null,
+    "accountId": "ac_9b67da217a0a",
+    "account": {
+     "accountId": "ac_9b67da217a0a",
+     "name": "거래량콕",
+     "initialCashKrw": 1000000,
+     "cashKrw": 1000000,
+     "createdAt": "2026-12-02T16:45:07.992+09:00",
+     "positionCount": 0,
+     "investedBasisKrw": 0,
+     "realizedPnlTotalKrw": 0,
+     "feeTotalKrw": 0
+    },
+    "positions": [],
+    "judgments": [],
+    "statusMessage": {
+     "text": "전량 현금 · 평가손익 +0원",
+     "at": "2026-12-02T16:45+09:00",
+     "fallback": true
     }
    }
   ],
-  "generatedAt": "2026-12-01T07:49:21Z",
+  "generatedAt": "2026-12-02T07:46:12Z",
   "source": "pop-os-sync",
-  "statusMessageCount": 4
+  "statusMessageCount": 6
  }
 }
